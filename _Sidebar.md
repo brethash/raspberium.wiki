@@ -1,7 +1,7 @@
 ### Wiki Navigation
 
 * [Home](https://github.com/brethash/raspberium/wiki/Home)
-* [Installation](https://github.com/brethash/raspberium/wiki/Prerequisites)
+* [Prerequisites](https://github.com/brethash/raspberium/wiki/Prerequisites)
 * [Installation](https://github.com/brethash/raspberium/wiki/Installation)
 * [Configuration](https://github.com/brethash/raspberium/wiki/Configuration)
 	* [Default Values](https://github.com/brethash/raspberium/wiki/Default_Values)
