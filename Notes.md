@@ -1,4 +1,6 @@
- * Frontend template is based on: [AdminLTE Control Panel Template by Almsteed Studio](https://almsaeedstudio.com/)
+ * Frontend template is based on: [AdminLTE Control Panel Template by Almsteed Studio](https://almsaeedstudio.com/).
+
+ * Kiosk mode javascript keyboard uses this [jQuery On-Screen Keyboard](https://github.com/Mottie/Keyboard).
  
  * For information on how to build the relay box, check out [this tutorial](http://www.instructables.com/id/Web-Controlled-8-Channel-Powerstrip/?ALLSTEPS). We're currently using 4 for this project, but build as many as you want!
  
