@@ -6,7 +6,7 @@
 * Mbstring PHP Extension
 * Tokenizer PHP Extension
 * XML PHP Extension
-* mcrypt
+* mcrypt PHP Extension
 * [Composer](https://getcomposer.org/)
 * [Official Laravel Server Installation Requirements](https://laravel.com/docs/5.3/installation)
 
