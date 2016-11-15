@@ -1,6 +1,5 @@
-## Kiosk Mode
-Kiosk mode integrates a javascript based popup keyboard to facilitate updating values for the Raspberium. This is particularly useful as the only other available Raspbian on screen keyboard is relatively painful to use.
+## There are a variety of different configurable options for your Raspberium
 
-* To enable kiosk mode, simply add ?kiosk=true to the end of the url in your browser.
-
-* To disable kiosk mode, simple add ?kiosk=false to the end of the url in your browser.
+* [Default Values](https://github.com/brethash/raspberium/wiki/Default_Values)
+* [Alternate Pin Configurations](https://github.com/brethash/raspberium/wiki/Alternate_Pin_Configurations)
+* [Kiosk Mode](https://github.com/brethash/raspberium/wiki/Kiosk_Mode)
