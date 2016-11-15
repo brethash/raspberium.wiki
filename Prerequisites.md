@@ -8,12 +8,12 @@
 * XML PHP Extension
 * mcrypt
 * [Composer](https://getcomposer.org/)
-* [Official Server Installation Requirements](https://laravel.com/docs/5.3/installation)
+* [Official Laravel Server Installation Requirements](https://laravel.com/docs/5.3/installation)
 
 ## Raspberium Prerequisites
 
 ### DHT22 Option
-* The [loldht](https://github.com/brethash/lol_dht22) library for the DHT22 sensor. This is my fork. Main difference is I reduced the sleep time to speed this sucker up. Woo! Make sure the script is installed at /usr/bin/loldht.
+* The [loldht](https://github.com/brethash/lol_dht22) library for the DHT22 sensor. This is my fork. The main difference is my fork has a reduced  sleep time to speed this sucker up. Woo! Make sure the script is installed at `/usr/bin/loldht`.
   * Make sure the www-data (or your apache user) has access to the loldht executable!
 * The [GPIO utility library](https://projects.drogon.net/raspberry-pi/wiringpi/the-gpio-utility/) to interact with the GPIO pins on the Raspberry Pi.
 
