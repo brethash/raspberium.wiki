@@ -13,14 +13,14 @@ This part may differ based on your specific relay setup, however most relay boar
 
 * Wire the 5V power wire to pin 2 on the Pi header.
 * Wire the GND to pin 6 on the Pi header.
-* To wire the individual relay triggers, connect them to open GPIO pins. I recommend starting with pin 31 (GPIO06) to keep things simple. For example, relay 1 to pin 31 (GPIO06), relay 2 to pin 33 (GPIO13), 
+* To wire the individual relay triggers, connect them to open GPIO pins. I recommend starting with pin 31 (GPIO06) to keep things simple. For example, relay 1 to pin 31 (GPIO06), relay 2 to pin 33 (GPIO13), etc.
 
 
 ### Optional: Touchscreen wiring
 This is the easiest one. Three simple steps:
 
 1. Connect the ribbon cable supplied with the touchscreen to the screen connector on the Pi. Make sure the cable is firmly seated in connetors on both the touchscreen board and the Pi.
-2.  Mount the Pi to the touchscreen board with the supplied standoff screws. 
+2.  Mount the Pi to the touchscreen board with the supplied standoff screws.
 3. Connect the positive wire from the touchscreen to pin 4 on the Pi header and the negative wire to pin 9 on the Pi header.
 
 Done.
