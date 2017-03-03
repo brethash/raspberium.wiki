@@ -2,11 +2,13 @@
 Please note, the pins referred to below are the actual numbered pins, not the GPIO label pins. GPIO pins are called out in parenthesis where applicable.
 i.e. pin 31 (GPIO06).
 
-### DHT22 Sensor Wiring
-To wire up the DHT22 sensor, refer to the diagram below:
-
 ### BME280 Sensor Wiring
-These instructions assume you have a premounted BME280 like the [adafruit](https://www.adafruit.com/product/2652) version.
+These instructions assume you have a premounted BME280 that supports the I2C interface like the [this one](https://smile.amazon.com/gp/product/B01LETIESU) version.
+
+* Connect the Vin pin on the BME280 to pin 1 on the Pi header.
+* Connect the GND pin on the BME280 to pin 6 on the Pi header.
+* Connect the SCL pin on the BME280 to pin 3 (SDK) on the Pi header.
+* Connect the SDA pin on the BME280 to pin 5 (SDO) on the Pi header.
 
 ### Relay Wiring
 This part may differ based on your specific relay setup, however most relay boards I've seen run off of 5V power.

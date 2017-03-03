@@ -3,7 +3,7 @@
 * Raspberry Pi 3
 * 4gb Micro SD card loaded up with current version of Raspbian (currently tested on Jessie)
 * 2.5A Micro USB power adapter
-* DHT22 or BME280 sensor
+* BME280 sensor ([this is what I use](https://smile.amazon.com/gp/product/B01LETIESU))
 * Relay Box (DIY or pre-assembled)
 
 
